@@ -1,0 +1,106 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: "class",
+  content: [
+    "./app/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./features/**/*.{js,jsx,ts,tsx}",
+  ],
+  presets: [require("nativewind/preset")],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: "#4F46E5",
+          50: "#EEF2FF",
+          100: "#E0E7FF",
+          200: "#C7D2FE",
+          300: "#A5B4FC",
+          400: "#818CF8",
+          500: "#6366F1",
+          600: "#4F46E5",
+          700: "#4338CA",
+          800: "#3730A3",
+          900: "#312E81",
+        },
+        secondary: {
+          DEFAULT: "#7C3AED",
+          50: "#F5F3FF",
+          100: "#EDE9FE",
+          200: "#DDD6FE",
+          300: "#C4B5FD",
+          400: "#A78BFA",
+          500: "#8B5CF6",
+          600: "#7C3AED",
+          700: "#6D28D9",
+          800: "#5B21B6",
+          900: "#4C1D95",
+        },
+        accent: "#8B5CF6",
+        background: {
+          DEFAULT: "#F8FAFC",
+          dark: "#0B1120",
+        },
+        surface: {
+          DEFAULT: "#FFFFFF",
+          dark: "#111827",
+        },
+        success: {
+          DEFAULT: "#16A34A",
+          light: "#DCFCE7",
+        },
+        warning: {
+          DEFAULT: "#F59E0B",
+          light: "#FEF3C7",
+        },
+        error: {
+          DEFAULT: "#DC2626",
+          light: "#FEE2E2",
+        },
+        text: {
+          DEFAULT: "#0F172A",
+          secondary: "#64748B",
+          dark: "#F1F5F9",
+          "secondary-dark": "#94A3B8",
+        },
+        border: {
+          DEFAULT: "#E2E8F0",
+          dark: "#1E293B",
+        },
+      },
+      fontFamily: {
+        sans: ["Inter_400Regular"],
+        medium: ["Inter_500Medium"],
+        semibold: ["Inter_600SemiBold"],
+        bold: ["Inter_700Bold"],
+        extrabold: ["Inter_800ExtraBold"],
+      },
+      fontSize: {
+        display: ["36px", { lineHeight: "44px", letterSpacing: "-0.02em" }],
+        h1: ["30px", { lineHeight: "38px", letterSpacing: "-0.02em" }],
+        h2: ["24px", { lineHeight: "32px", letterSpacing: "-0.01em" }],
+        h3: ["20px", { lineHeight: "28px", letterSpacing: "-0.01em" }],
+        "body-lg": ["17px", { lineHeight: "26px" }],
+        body: ["15px", { lineHeight: "22px" }],
+        caption: ["13px", { lineHeight: "18px" }],
+        button: ["16px", { lineHeight: "20px" }],
+      },
+      borderRadius: {
+        xs: "8px",
+        sm: "12px",
+        md: "16px",
+        lg: "20px",
+        xl: "24px",
+        "2xl": "28px",
+        full: "999px",
+      },
+      spacing: {
+        4.5: "18px",
+        13: "52px",
+        15: "60px",
+        18: "72px",
+      },
+    },
+  },
+  plugins: [],
+};
